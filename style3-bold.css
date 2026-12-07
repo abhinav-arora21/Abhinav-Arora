@@ -1,0 +1,387 @@
+/* ==========================================================
+   STYLE 3: BOLD & CREATIVE
+   Cream background, thick black borders, yellow + coral.
+   Good if you want to stand out from the usual resume.
+   ========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Work+Sans:wght@400;500&display=swap');
+
+:root {
+  --cream: #fff8e7;
+  --ink: #111111;
+  --yellow: #ffd23f;
+  --coral: #ff6b5b;
+  --mint: #7ee8c1;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 800;
+}
+
+a {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.container {
+  width: 90%;
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+/* ---------- NAV BAR ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--yellow);
+  border-bottom: 3px solid var(--ink);
+}
+
+.nav-wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.logo {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  text-decoration: none;
+  background: var(--ink);
+  color: var(--yellow);
+  padding: 2px 12px;
+  border-radius: 6px;
+}
+
+.nav a {
+  text-decoration: none;
+  margin-left: 14px;
+  padding: 4px 10px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  font-size: 15px;
+}
+
+.nav a:hover {
+  border-color: var(--ink);
+  background: var(--white);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  padding: 60px 0 40px;
+}
+
+.hero-grid {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.profile-photo {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border: 4px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 10px 10px 0 var(--coral);
+  background: var(--mint);
+  flex-shrink: 0;
+  transform: rotate(-3deg);
+}
+
+.hero-label {
+  display: inline-block;
+  background: var(--mint);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  padding: 2px 14px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.hero h1 {
+  font-size: 64px;
+  line-height: 1;
+  margin: 14px 0;
+}
+
+.hero-tagline {
+  margin-bottom: 26px;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--coral);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  padding: 10px 24px;
+  margin-right: 12px;
+  font-weight: 700;
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: 0.15s;
+}
+
+.btn:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.btn-outline {
+  background: var(--white);
+}
+
+/* ---------- STATS STRIP ---------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  padding: 20px 0 40px;
+}
+
+.stat {
+  background: var(--white);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 16px 12px;
+  text-align: center;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.stat:nth-child(odd) {
+  background: var(--yellow);
+}
+
+.stat strong {
+  display: block;
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.stat span {
+  font-size: 13px;
+}
+
+/* ---------- SECTIONS ---------- */
+.section {
+  padding: 50px 0;
+}
+
+.section-title {
+  display: inline-block;
+  font-size: 32px;
+  background: var(--mint);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  padding: 2px 18px;
+  margin-bottom: 30px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.summary {
+  font-size: 18px;
+  background: var(--white);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 24px;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+  background: var(--white);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 26px;
+  box-shadow: 7px 7px 0 var(--ink);
+  transition: 0.15s;
+}
+
+.card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 10px 10px 0 var(--ink);
+}
+
+.job-head {
+  margin-bottom: 12px;
+}
+
+.job-head h3 {
+  font-size: 22px;
+}
+
+.company {
+  font-weight: 700;
+  color: var(--coral);
+}
+
+.date {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.highlight {
+  background: var(--yellow);
+}
+
+.highlight .company {
+  color: var(--ink);
+}
+
+/* ---------- LEADERSHIP ---------- */
+.plain-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.plain-list li {
+  background: var(--white);
+  border: 3px solid var(--ink);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+}
+
+/* ---------- SKILLS ---------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.skill-box {
+  background: var(--white);
+  border: 3px solid var(--ink);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 6px 6px 0 var(--coral);
+}
+
+.skill-box h3 {
+  margin-bottom: 12px;
+}
+
+.skill-box ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-box li {
+  margin: 0;
+  padding: 3px 12px;
+  font-size: 14px;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+}
+
+/* ---------- EDUCATION ---------- */
+.edu-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.edu {
+  margin-bottom: 0;
+}
+
+.edu h3 {
+  font-size: 18px;
+}
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+  background: var(--ink);
+  color: var(--cream);
+  text-align: center;
+  padding: 50px 0 30px;
+  margin-top: 40px;
+}
+
+.site-footer a {
+  color: var(--yellow);
+}
+
+.site-footer h2 {
+  font-size: 34px;
+  margin-bottom: 14px;
+}
+
+.copy {
+  margin-top: 24px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 760px) {
+  .nav-wrap {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav a {
+    margin: 2px;
+  }
+
+  .hero-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .skill-box ul {
+    justify-content: center;
+  }
+
+  .skills-grid,
+  .edu-list {
+    grid-template-columns: 1fr;
+  }
+}
